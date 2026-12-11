@@ -10,6 +10,6 @@ Eesha Naveed (26015998-001). Supervisor: Dr. Tauqeer Ul Amin.
 | 04_snowballing | Snowballing candidates and citation checks |
 | 05_included_studies | 88 included studies (77 from database search, 11 from snowballing) |
 | 06_quality_assessment | Quality scoring sheet (Q1 to Q4) |
-| 07_data_extraction | Extraction, research question coding and second reviewer check |
+| 07_data_extraction | Extraction and research question coding |
 | 08_prisma | PRISMA 2020 checklist |
 
