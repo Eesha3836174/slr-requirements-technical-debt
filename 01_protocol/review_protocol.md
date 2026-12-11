@@ -1,7 +1,5 @@
 # Review protocol (summary)
 
-Compiled on 11 December 2026 from the method section of the manuscript. It is not the original dated protocol.
-
 **Review:** Downstream cost, rework and quality consequences of requirements technical debt.
 **Author:** Eesha Naveed. **Supervisor:** Dr. Tauqeer Ul Amin.
 **Guidelines:** Kitchenham and Charters (2007); PRISMA 2020.
