@@ -1,0 +1,89 @@
+﻿Paper ID,Title,Year,Venue,DOI / URL,Found by
+P001,Towards a holistic definition of requirements debt,2019,2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM),https://ieeexplore.ieee.org/abstract/document/8870159/,Database search
+P002,An initial theory to understand and manage requirements engineering debt in practice,2023,Information and Software Technology,https://www.sciencedirect.com/science/article/pii/S0950584923000551,Database search
+P003,Identification and measurement of Requirements Technical Debt in software development: A systematic literature review,2022,Journal of Systems and Software,https://www.sciencedirect.com/science/article/pii/S0164121222001650,Database search
+P004,OntoReD: requirements debt ontology,2026,Requirements Engineering,10.1007/s00766-026-00459-8,Database search
+P006,"Requirements debt: causes, consequences, and mitigating practices.",2022,SEKE,http://ksiresearch.org/seke/seke22paper/paper114.pdf,Database search
+P007,Modelling the quantification of requirements technical debt,2024,Requirements Engineering,10.1007/s00766-024-00424-3,Database search
+P008,Identification and management of requirements debt: Systematic mapping study and survey,2020,Not available,https://www.diva-portal.org/smash/record.jsf?pid=diva2:1492963,Database search
+P009,Identification and Measurement of Technical Debt Requirements in Software Development: a Systematic Literature Review,2021,arXiv preprint (arXiv:2105.14232),10.48550/arXiv.2105.14232,Database search
+P010,Quantifying requirements technical debt: A systematic mapping study and a conceptual model,2023,2023 IEEE 31st international requirements engineering conference (RE),https://ieeexplore.ieee.org/abstract/document/10260751/,Database search
+P011,Identifying and Measuring Technical Debt in Software Requirements: a supporting guide,2023,Proceedings of the XIX Brazilian Symposium on Information Systems,10.1145/3592813.3592925,Database search
+P012,Requirements technical debt through the lens of environment assumptions,2025,2025 IEEE/ACM International Conference on Technical Debt (TechDebt),https://ieeexplore.ieee.org/abstract/document/11024540/,Database search
+P013,A study on reported under-documented non-functional requirements as an indicator of technical debt,2025,Software Quality Journal,https://idp.springer.com/authorize/casa?redirect_uri=https://link.springer.com/article/10.1007/s11219-025-09725-4&casa_token=RCnXk_fcYkQAAAAA:rJNjhECXcd1CwqXxShE23xHtSJfUYjfIN1B7SzXXqJsbMlZty3ytL_PSI8ygYefNd6sp6eLoyGu_j7IZTA,Database search
+P014,Towards Quantifying Requirements Technical Debt for Software Requirements concerning Veracity: A Perspective and Research Roadmap,2024,arXiv preprint (arXiv:2407.00391),10.48550/arXiv.2407.00391,Database search
+P016,MANA-RTD: A Structured Process for Managing Requirements Technical Debt in Real Projects,2026,Proceedings of the 2026 ACM/IEEE International Conference on Technical Debt,10.1145/3794915.3795787,Database search
+P017,"Ensuring Trust and Integrity in Software Systems: Identifying, Integrating, and Measuring Veracity Requirements Technical Debt: A Systematic Literature Review.",2024,Not available,https://veracity.wgtn.ac.nz/wp-content/uploads/2024/07/Literature_Review_Veracity_03072024ON.pdf,Database search
+P018,Technical Debt and Waste in Non-functional Requirements Documentation: An Exploratory Study,2019,Product-Focused Software Process Improvement,10.1007/978-3-030-35333-9_16,Database search
+P019,What does a Public Discourse state about Requirements Process Debt Causes?,2025,2025 IEEE 33rd International Requirements Engineering Conference (RE),https://ieeexplore.ieee.org/abstract/document/11190374/,Database search
+P020,The Role of Environmental Assumptions in Shaping Requirements Technical Debt,2025,Applied Sciences,https://www.mdpi.com/2076-3417/15/14/8028,Database search
+P021,Towards a Large Language Model Based Approach for the Management of Requirements Technical Debt,2026,Not available,Not available,Database search
+P022,A practitioner survey on requirements technical debt quantification,2025,Journal of Systems and Software,10.1016/j.jss.2025.112538,Database search
+P023,Using Fine-Tuned and Context-Aware Large Language Models for Requirements Technical Debt Evaluation in Systems Engineering Work Products,2025,"Thesis, Worcester Polytechnic Institute",Not available,Database search
+P024,Requirements Debt in AI-Enabled Perception Systems Development: An Industrial RE4AI Perspective,2026,arXiv preprint arXiv:2604.27825,https://arxiv.org/abs/2604.27825,Database search
+P025,Understanding practitioners’ reasoning and requirements for efficient tool support in technical debt management,2025,Empirical Software Engineering,10.1007/s10664-025-10691-5,Database search
+P026,Sociotechnical debt in Software projects: measuring sociotechnical factors impacting requirements elicitation,2024,"2024 9th International Engineering, Sciences and Technology Conference (IESTEC)",10.1109/IESTEC62784.2024.10820229,Database search
+P029,Quantifying Environmental Assumptions Volatility and Its Role in Requirements Technical Debt Accumulation,2025,Electronics,10.3390/electronics14244930,Database search
+P030,Exploring Intelligent Document Processing Technology for Discovering Requirements Debt in Systems Engineering Management Plans,2025,Procedia Computer Science,10.1016/j.procs.2025.08.223,Database search
+P031,Organizing the TD management landscape for requirements and requirements documentation debt,2022,Not available,Not available,Database search
+P032,Practitioner Perceptions on Requirements Technical Debt Quantification,2024,Available at SSRN 4945917,Not available,Database search
+P033,Veracity Debt: Practitioners Voices on Managing Software Requirements Concerning Veracity,2025,Not available,Not available,Database search
+P034,Eliciting public discourse of SE tool providers in a study on requirements process debt-a different shade of gray,2024,Brazilian Symposium on Software Quality (SBQS 2024),10.1145/3701625.3701658,Database search
+P036,"Modelling the Quantification of Technical Debt: A Theoretical Foundation for Quantifying Code, Design, Architecture, and Requirements Technical Debt",2024,Not available,Not available,Database search
+P043,Quality of software requirements specification in agile projects: A cross-case analysis of six companies,2018,Journal of Systems and Software,https://doi.org/10.1016/j.jss.2018.04.064,Database search
+P052,MedNegotiator: Automating requirements negotiation in healthcare; simulating clinical and technical perspectives using Generative AI agents,2026,Array,https://doi.org/10.1016/j.array.2026.100783,Database search
+P060,Adopting formal methods on requirements verification and validation for cyber-physical systems: A systematic literature review,2022,IFAC-PapersOnLine,https://doi.org/10.1016/j.ifacol.2022.10.131,Database search
+P062,Rapid quality assurance with Requirements Smells,2017,Journal of Systems and Software,https://doi.org/10.1016/j.jss.2016.02.047,Database search
+P064,Chapter 6 - System Requirements,2015,Developing and Managing Embedded Systems and Products,https://doi.org/10.1016/B978-0-12-405879-8.00006-4,Database search
+P072,Towards automation for rework reduction in software development: An approach,2025,Procedia Computer Science,https://doi.org/10.1016/j.procs.2025.07.104,Database search
+P073,Technical debt is not just technical: An industrial case study in large agile software development,2026,Journal of Systems and Software,https://doi.org/10.1016/j.jss.2025.112719,Database search
+P075,Practitioners’ perceptions on requirements smells,2025,Information and Software Technology,https://doi.org/10.1016/j.infsof.2025.107823,Database search
+P077,AI-Driven Agile Systems Engineering Approach for Managing Cross-System Interactions,2025,Procedia Computer Science,https://doi.org/10.1016/j.procs.2025.08.219,Database search
+P081,A Defect Detection Method for the Primary Stage of Software Development,2022,"Computers, Materials and Continua",https://doi.org/10.32604/cmc.2023.035846,Database search
+P082,User Centered Non-Functional Requirements Specification – An Extended Use-Case Diagram,2024,Procedia Computer Science,https://doi.org/10.1016/j.procs.2024.04.026,Database search
+P084,A planning and lifecycle cost model for industrial Internet of Things systems,2026,Computers & Industrial Engineering,https://doi.org/10.1016/j.cie.2026.112339,Database search
+P090,AST-guided transformers for sustainable and reliable UML modeling,2026,Machine Learning with Applications,https://doi.org/10.1016/j.mlwa.2026.100940,Database search
+P094,Ensuring quality in software requirement engineering process: A comparative study,2025,Egyptian Informatics Journal,https://doi.org/10.1016/j.eij.2025.100754,Database search
+P103,Scope determined (D) versus scope determining (G) requirements: A new significant categorization of requirements,2026,Science of Computer Programming,https://doi.org/10.1016/j.scico.2026.103504,Database search
+P105,A benchmarking process to assess software requirements documentation for space applications,2015,Journal of Systems and Software,https://doi.org/10.1016/j.jss.2014.10.054,Database search
+P111,Automated events identification in use cases,2015,Information and Software Technology,https://doi.org/10.1016/j.infsof.2014.09.011,Database search
+P123,Element quality indicator: A quality assessment and defect detection method for software requirement specification,2023,Heliyon,https://doi.org/10.1016/j.heliyon.2023.e16469,Database search
+P143,Is using deep learning frameworks free? characterizing technical debt in deep learning frameworks,2020,Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering: Software Engineering in Society,10.1145/3377815.3381377,Database search
+P145,A large-scale empirical study on self-admitted technical debt,2016,Proceedings of the 13th International Conference on Mining Software Repositories,10.1145/2901739.2901742,Database search
+P146,Characterizing Self-Admitted Technical Debt Generated by AI Coding Agents,2026,Proceedings of the 23rd International Conference on Mining Software Repositories,https://dl.acm.org/doi/10.1145/3793302.3793588,Database search
+P147,GitDelver enterprise dataset (GDED): an industrial closed-source dataset for socio-technical research,2022,Proceedings of the 19th International Conference on Mining Software Repositories,10.1145/3524842.3528003,Database search
+P150,Five Reasons for Including Technical Debt in the Software Engineering Curriculum,2015,Proceedings of the 2015 European Conference on Software Architecture Workshops,10.1145/2797433.2797462,Database search
+P153,Requirements volatility in software architecture design: an exploratory case study,2017,Proceedings of the 2017 International Conference on Software and System Process,10.1145/3084100.3084105,Database search
+P154,Application of human-centered design practices in the agile requirements engineering process: a case study in a public company,2024,Proceedings of the XXIII Brazilian Symposium on Software Quality,10.1145/3701625.3701635,Database search
+P157,Quality Requirements Elicition in Agile,2023,2023 25th International Multitopic Conference (INMIC),10.1109/INMIC60434.2023.10466157,Database search
+P158,Proposed Framework to Manage Non-Functional Requirements in Agile,2023,IEEE Access,10.1109/ACCESS.2023.3281195,Database search
+P160,Controlling software cost using fuzzy Quality based EVM,2015,"2015 International Conference on Computing, Control, Networking, Electronics and Embedded Systems Engineering (ICCNEEE)",10.1109/ICCNEEE.2015.7381377,Database search
+P161,A Meta-Requirement Approach to Validate User Requirement Specification: Threshold Definition,2023,2023 IEEE 8th International Conference On Software Engineering and Computer Systems (ICSECS),10.1109/ICSECS58457.2023.10256371,Database search
+P162,Evaluating the Impact of Pair Documentation on Requirements Quality in Agile Software Development,2025,IEEE Access,10.1109/ACCESS.2025.3550123,Database search
+P163,Non Functional Requirements Identification and Classification Using Transfer Learning Model,2023,IEEE Access,10.1109/ACCESS.2023.3295238,Database search
+P164,Bridging Precision and Complexity: A Novel Machine Learning Approach for Ambiguity Detection in Software Requirements,2025,IEEE Access,10.1109/ACCESS.2025.3529943,Database search
+P166,Detecting and Repairing Incomplete Software Requirements with Multi-LLM Ensembles,2025,2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE),10.1109/ASE63991.2025.00328,Database search
+P167,A Comparison Study of the Existing Requirements Ambiguity Detection Framework,2024,"2024 10th International Conference on Computing, Engineering and Design (ICCED)",10.1109/ICCED64257.2024.10983551,Database search
+P168,Identifying Key Factors for Using Ethnography in Software Requirements Elicitation: A Systematic Literature Review,2024,2024 12th International Conference in Software Engineering Research and Innovation (CONISOFT),10.1109/CONISOFT63288.2024.00020,Database search
+P173,Completeness and Consistency of Tabular Requirements: An SMT-Based Verification Approach,2025,IEEE Transactions on Software Engineering,10.1109/TSE.2025.3530820,Database search
+P174,Developing an Adaptive Requirement Elicitation Framework: A Study for State Enterprises of Thailand,2024,"2024 Research, Invention, and Innovation Congress: Innovative Electricals and Electronics (RI2C)",10.1109/RI2C64012.2024.10784382,Database search
+P176,Identifying Architecturally Significant Functional Requirements,2015,2015 IEEE/ACM 5th International Workshop on the Twin Peaks of Requirements and Architecture,10.1109/TwinPeaks.2015.9,Database search
+P181,The financial aspect of managing technical debt: A systematic literature review,2015,Information and Software Technology,10.1016/j.infsof.2015.04.001,Database search
+P184,Identifying design and requirement self-admitted technical debt using N-gram IDF,2018,"Proceedings - 2018 9th International Workshop on Empirical Software Engineering in Practice, IWESEP 2018",10.1109/IWESEP.2018.00010,Database search
+P186,SCGRU: A general approach for identifying multiple classes of self-admitted technical debt with text generation oversampling,2023,Journal of Systems and Software,10.1016/j.jss.2022.111514,Database search
+P193,Identifying Relevant Factors of Requirements Quality: An Industrial Case Study,2024,Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics),10.1007/978-3-031-57327-9_2,Database search
+P196,Trade-off decisions across time in technical debt management: A systematic literature review,2018,Proceedings - International Conference on Software Engineering,10.1145/3194164.3194171,Database search
+P198,Identification and analysis of the elements required to manage technical debt by means of a systematic mapping study,2017,Journal of Systems and Software,10.1016/j.jss.2016.10.018,Database search
+P200,Challenges of Software Requirements Quality Assurance and Validation: A Systematic Literature Review,2021,IEEE Access,10.1109/ACCESS.2021.3117989,Database search
+P206,Using real options to manage Technical Debt in Requirements Engineering,2015,"2015 IEEE 23rd International Requirements Engineering Conference, RE 2015 - Proceedings",10.1109/RE.2015.7320428,Database search
+P207,Impacts of agile requirements documentation debt on software projects: a retrospective study,2016,ACM SAC '16,Not recorded,Snowballing
+P208,Status quo in requirements engineering: A theory and a global family of surveys (NaPiRE),2019,ACM TOSEM,Not recorded,Snowballing
+P209,On the perceived harmfulness of requirement smells: An empirical study,2020,REFSQ '20 Workshops,Not recorded,Snowballing
+P210,Integrating traceability within the IDE to prevent requirements documentation debt,2018,IEEE SEAA '18,Not recorded,Snowballing
+P211,On the role of requirements in understanding and managing technical debt,2012,IEEE MTD '12,Not recorded,Snowballing
+P212,"Hearing the voice of software practitioners on causes, effects, and practices to deal with documentation debt",2020,REFSQ '20,Not recorded,Snowballing
+P214,Systematic elaboration of compliance requirements using compliance debt and portfolio theory,2014,REFSQ '14,Not recorded,Snowballing
+P215,Analyzing the concept of technical debt in the context of agile software development: A systematic literature review,2017,Information and Software Technology (IST),Not recorded,Snowballing
+P216,Actions and impediments for technical debt prevention: results from a global family of industrial surveys,2020,ACM SAC '20,Not recorded,Snowballing
+P221,Job satisfaction at risk: Measuring the role of process debt in agile software development,2025,Journal of Systems and Software (JSS),Not recorded,Snowballing
+P222,Automated smell detection and recommendation in natural language requirements,2024,IEEE TSE,Not recorded,Snowballing
