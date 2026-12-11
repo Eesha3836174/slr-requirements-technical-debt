@@ -13,7 +13,3 @@ Eesha Naveed (26015998-001). Supervisor: Dr. Tauqeer Ul Amin.
 | 07_data_extraction | Extraction, research question coding and second reviewer check |
 | 08_prisma | PRISMA 2020 checklist |
 
-Full-text PDFs are not included.
-
-## Status
-Quality scores, parts of the data extraction, research question coding and the second reviewer check are not yet filled in. Snowballing citation links are still being verified.
